@@ -1,0 +1,45 @@
+
+
+*{margin:0;
+    padding:0;
+    color: rgb(245, 244, 244);
+}
+    div{
+    background-color: rgb(16, 15, 15);
+    
+    height: 50px;;
+}
+body{
+    background-color: rgb(245, 244, 244);
+}
+a{
+    margin-left: 10px;
+
+}
+logo{
+    width:50px;
+
+}
+button{
+   color: rgb(228, 220, 215);
+   background-color: sandybrown;
+}
+
+/* 
+*{
+    color: white;
+}
+body{
+    background-color: rgb(15, 13, 13);
+}
+div{
+
+}
+#div1{
+    background-color: salmon;
+}
+h1{
+    text-transform: none;
+    height: 40px;
+} */
+
